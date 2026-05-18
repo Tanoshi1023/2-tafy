@@ -1,0 +1,251 @@
+
+9777_UI_Winamount.png
+size: 1145,1145
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Glow_22
+  rotate: false
+  xy: 444, 157
+  size: 145, 135
+  orig: 145, 135
+  offset: 0, 0
+  index: -1
+Glow_Blur
+  rotate: false
+  xy: 2, 380
+  size: 440, 440
+  orig: 440, 440
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_0
+  rotate: false
+  xy: 771, 969
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_1
+  rotate: false
+  xy: 771, 793
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_2
+  rotate: false
+  xy: 444, 646
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_3
+  rotate: false
+  xy: 730, 617
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_4
+  rotate: false
+  xy: 444, 470
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_5
+  rotate: false
+  xy: 730, 441
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_6
+  rotate: false
+  xy: 444, 294
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_7
+  rotate: false
+  xy: 730, 265
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_8
+  rotate: true
+  xy: 2, 94
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+Sparks_Yellow_9
+  rotate: true
+  xy: 178, 94
+  size: 284, 174
+  orig: 284, 174
+  offset: 0, 0
+  index: -1
+board
+  rotate: false
+  xy: 2, 2
+  size: 304, 90
+  orig: 304, 90
+  offset: 0, 0
+  index: -1
+board_add
+  rotate: true
+  xy: 354, 76
+  size: 302, 88
+  orig: 302, 88
+  offset: 0, 0
+  index: -1
+board_light_glow
+  rotate: true
+  xy: 1016, 44
+  size: 327, 97
+  orig: 327, 97
+  offset: 0, 0
+  index: -1
+coin_fbf_0
+  rotate: false
+  xy: 1057, 1062
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_1
+  rotate: false
+  xy: 1057, 979
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_10
+  rotate: true
+  xy: 693, 181
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_11
+  rotate: true
+  xy: 693, 97
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_12
+  rotate: true
+  xy: 693, 13
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_13
+  rotate: false
+  xy: 776, 182
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_14
+  rotate: false
+  xy: 860, 182
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_15
+  rotate: true
+  xy: 776, 98
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_16
+  rotate: true
+  xy: 776, 14
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_2
+  rotate: false
+  xy: 1057, 896
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_3
+  rotate: false
+  xy: 1057, 813
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_4
+  rotate: false
+  xy: 1057, 730
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_5
+  rotate: false
+  xy: 591, 211
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_6
+  rotate: true
+  xy: 444, 73
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_7
+  rotate: true
+  xy: 527, 73
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_8
+  rotate: true
+  xy: 610, 127
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+coin_fbf_9
+  rotate: true
+  xy: 610, 43
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+eff_particle
+  rotate: false
+  xy: 308, 18
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1
+frame
+  rotate: true
+  xy: 1016, 373
+  size: 355, 127
+  orig: 355, 127
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 822
+  size: 767, 321
+  orig: 767, 321
+  offset: 0, 0
+  index: -1

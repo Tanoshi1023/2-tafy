@@ -1,0 +1,139 @@
+
+9777_Transition_BonusG.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BGBack
+  rotate: true
+  xy: 1868, 901
+  size: 100, 60
+  orig: 100, 60
+  offset: 0, 0
+  index: -1
+G_Body
+  rotate: false
+  xy: 984, 1300
+  size: 1030, 361
+  orig: 1030, 361
+  offset: 0, 0
+  index: -1
+G_head
+  rotate: false
+  xy: 1021, 417
+  size: 263, 212
+  orig: 263, 212
+  offset: 0, 0
+  index: -1
+G_mouth
+  rotate: false
+  xy: 1269, 226
+  size: 196, 165
+  orig: 196, 165
+  offset: 0, 0
+  index: -1
+G_tongue
+  rotate: false
+  xy: 1199, 84
+  size: 68, 154
+  orig: 68, 154
+  offset: 0, 0
+  index: -1
+W_bodyR
+  rotate: false
+  xy: 1575, 1003
+  size: 372, 295
+  orig: 372, 295
+  offset: 0, 0
+  index: -1
+W_bodyUp
+  rotate: true
+  xy: 2, 121
+  size: 460, 761
+  orig: 460, 761
+  offset: 0, 0
+  index: -1
+W_tongue
+  rotate: true
+  xy: 1005, 93
+  size: 145, 192
+  orig: 145, 192
+  offset: 0, 0
+  index: -1
+Wate_big
+  rotate: false
+  xy: 2, 1065
+  size: 980, 596
+  orig: 980, 596
+  offset: 0, 0
+  index: -1
+lightningG1
+  rotate: false
+  xy: 1021, 240
+  size: 246, 175
+  orig: 246, 175
+  offset: 0, 0
+  index: -1
+lightningG2
+  rotate: false
+  xy: 765, 110
+  size: 238, 147
+  orig: 238, 147
+  offset: 0, 0
+  index: -1
+lightningG3
+  rotate: false
+  xy: 1949, 1154
+  size: 51, 144
+  orig: 51, 144
+  offset: 0, 0
+  index: -1
+lightning_Gold
+  rotate: false
+  xy: 1575, 821
+  size: 291, 180
+  orig: 291, 180
+  offset: 0, 0
+  index: -1
+rain
+  rotate: true
+  xy: 984, 841
+  size: 457, 589
+  orig: 457, 589
+  offset: 0, 0
+  index: -1
+sky
+  rotate: false
+  xy: 967, 631
+  size: 565, 208
+  orig: 565, 208
+  offset: 0, 0
+  index: -1
+w-bodyL
+  rotate: false
+  xy: 2, 583
+  size: 963, 480
+  orig: 963, 480
+  offset: 0, 0
+  index: -1
+w_head
+  rotate: true
+  xy: 765, 259
+  size: 322, 254
+  orig: 322, 254
+  offset: 0, 0
+  index: -1
+w_mouth
+  rotate: false
+  xy: 1286, 393
+  size: 236, 236
+  orig: 236, 236
+  offset: 0, 0
+  index: -1
+wate
+  rotate: false
+  xy: 2, 1663
+  size: 2026, 363
+  orig: 2026, 363
+  offset: 0, 0
+  index: -1

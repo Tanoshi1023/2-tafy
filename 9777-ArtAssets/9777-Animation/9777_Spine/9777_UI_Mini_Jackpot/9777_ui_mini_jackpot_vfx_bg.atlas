@@ -1,0 +1,27 @@
+
+9777_ui_mini_jackpot_vfx_bg.png
+size: 950,950
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+circle_lotus_1
+  rotate: false
+  xy: 2, 2
+  size: 395, 392
+  orig: 395, 392
+  offset: 0, 0
+  index: -1
+circle_lotus_2
+  rotate: false
+  xy: 577, 611
+  size: 359, 337
+  orig: 359, 337
+  offset: 0, 0
+  index: -1
+light_glow
+  rotate: false
+  xy: 2, 396
+  size: 573, 552
+  orig: 573, 552
+  offset: 0, 0
+  index: -1

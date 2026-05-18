@@ -1,0 +1,209 @@
+
+9777_Symbol_R.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+9777_R_Thunder
+  rotate: false
+  xy: 358, 1239
+  size: 313, 313
+  orig: 313, 313
+  offset: 0, 0
+  index: -1
+Text Major
+  rotate: false
+  xy: 937, 1952
+  size: 312, 88
+  orig: 312, 88
+  offset: 0, 0
+  index: -1
+Text Mini
+  rotate: false
+  xy: 159, 1123
+  size: 190, 88
+  orig: 190, 88
+  offset: 0, 0
+  index: -1
+Text Minor
+  rotate: false
+  xy: 1563, 1954
+  size: 284, 86
+  orig: 284, 86
+  offset: 0, 0
+  index: -1
+Text_Major_Glow
+  rotate: true
+  xy: 2, 1090
+  size: 548, 155
+  orig: 548, 155
+  offset: 0, 0
+  index: -1
+Text_Mini_Glow
+  rotate: true
+  xy: 159, 1213
+  size: 425, 197
+  orig: 425, 197
+  offset: 0, 0
+  index: -1
+Text_Minor_Glow
+  rotate: false
+  xy: 404, 1879
+  size: 531, 161
+  orig: 531, 161
+  offset: 0, 0
+  index: -1
+back_gem
+  rotate: true
+  xy: 274, 1020
+  size: 101, 100
+  orig: 101, 100
+  offset: 0, 0
+  index: -1
+background
+  rotate: false
+  xy: 1187, 1797
+  size: 167, 151
+  orig: 167, 151
+  offset: 0, 0
+  index: -1
+background_2
+  rotate: false
+  xy: 1356, 1797
+  size: 167, 151
+  orig: 167, 151
+  offset: 0, 0
+  index: -1
+background_fit
+  rotate: false
+  xy: 673, 1247
+  size: 155, 141
+  orig: 155, 141
+  offset: 0, 0
+  index: -1
+circle_fx
+  rotate: false
+  xy: 1019, 1612
+  size: 162, 162
+  orig: 162, 162
+  offset: 0, 0
+  index: -1
+frame_cut
+  rotate: true
+  xy: 1251, 1950
+  size: 90, 310
+  orig: 90, 310
+  offset: 0, 0
+  index: -1
+gem
+  rotate: false
+  xy: 1068, 1505
+  size: 104, 105
+  orig: 104, 105
+  offset: 0, 0
+  index: -1
+impact
+  rotate: false
+  xy: 830, 1475
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+impact_glow
+  rotate: false
+  xy: 274, 919
+  size: 100, 99
+  orig: 100, 99
+  offset: 0, 0
+  index: -1
+medal 1
+  rotate: true
+  xy: 673, 1390
+  size: 162, 155
+  orig: 162, 155
+  offset: 0, 0
+  index: -1
+medal 1_glow
+  rotate: true
+  xy: 830, 1239
+  size: 106, 115
+  orig: 106, 115
+  offset: 0, 0
+  index: -1
+medal 2
+  rotate: false
+  xy: 1849, 1937
+  size: 175, 103
+  orig: 175, 103
+  offset: 0, 0
+  index: -1
+medal 2_glow
+  rotate: true
+  xy: 962, 1490
+  size: 115, 104
+  orig: 115, 104
+  offset: 0, 0
+  index: -1
+medal 3
+  rotate: false
+  xy: 1019, 1776
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+medal 3_glow
+  rotate: false
+  xy: 830, 1347
+  size: 117, 126
+  orig: 117, 126
+  offset: 0, 0
+  index: -1
+particle_04
+  rotate: false
+  xy: 2, 1640
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+thunder/thunder_00
+  rotate: false
+  xy: 747, 1607
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_02
+  rotate: false
+  xy: 2, 818
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_04
+  rotate: false
+  xy: 2, 546
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_06
+  rotate: false
+  xy: 2, 274
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_08
+  rotate: false
+  xy: 2, 2
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+white_glow
+  rotate: false
+  xy: 404, 1554
+  size: 341, 323
+  orig: 341, 323
+  offset: 0, 0
+  index: -1

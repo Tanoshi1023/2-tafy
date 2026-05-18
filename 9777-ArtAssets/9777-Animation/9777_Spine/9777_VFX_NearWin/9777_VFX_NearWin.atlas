@@ -1,0 +1,251 @@
+
+9777_VFX_NearWin.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Particle_Flare
+  rotate: false
+  xy: 95, 671
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+fx1_2
+  rotate: false
+  xy: 2, 699
+  size: 119, 248
+  orig: 119, 248
+  offset: 0, 0
+  index: -1
+fx2 copy
+  rotate: false
+  xy: 2, 275
+  size: 81, 189
+  orig: 81, 189
+  offset: 0, 0
+  index: -1
+line_glow
+  rotate: true
+  xy: 123, 928
+  size: 19, 273
+  orig: 19, 273
+  offset: 0, 0
+  index: -1
+particle/particle_00
+  rotate: false
+  xy: 123, 842
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_01
+  rotate: false
+  xy: 123, 756
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_02
+  rotate: false
+  xy: 214, 842
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_03
+  rotate: false
+  xy: 214, 756
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_04
+  rotate: false
+  xy: 305, 842
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_05
+  rotate: false
+  xy: 305, 756
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_06
+  rotate: true
+  xy: 2, 184
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_07
+  rotate: true
+  xy: 2, 93
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_08
+  rotate: true
+  xy: 2, 2
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_09
+  rotate: false
+  xy: 123, 670
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_10
+  rotate: false
+  xy: 214, 670
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_11
+  rotate: false
+  xy: 305, 670
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_12
+  rotate: false
+  xy: 95, 584
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_13
+  rotate: false
+  xy: 95, 498
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_14
+  rotate: false
+  xy: 186, 584
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_15
+  rotate: false
+  xy: 186, 498
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_16
+  rotate: false
+  xy: 277, 584
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_17
+  rotate: false
+  xy: 277, 498
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_18
+  rotate: false
+  xy: 95, 412
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_19
+  rotate: false
+  xy: 186, 412
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_20
+  rotate: false
+  xy: 277, 412
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_21
+  rotate: false
+  xy: 85, 326
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_22
+  rotate: false
+  xy: 176, 326
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_23
+  rotate: false
+  xy: 267, 326
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_24
+  rotate: false
+  xy: 88, 240
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_25
+  rotate: false
+  xy: 88, 154
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_26
+  rotate: false
+  xy: 179, 240
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_27
+  rotate: false
+  xy: 88, 68
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_28
+  rotate: false
+  xy: 179, 154
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+particle/particle_29
+  rotate: true
+  xy: 270, 235
+  size: 89, 84
+  orig: 89, 84
+  offset: 0, 0
+  index: -1
+solid_glow
+  rotate: false
+  xy: 2, 466
+  size: 91, 231
+  orig: 91, 231
+  offset: 0, 0
+  index: -1

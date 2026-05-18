@@ -1,0 +1,230 @@
+
+9777_Bonus_Snake.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Ray_Up_09
+  rotate: false
+  xy: 2, 512
+  size: 250, 250
+  orig: 250, 250
+  offset: 0, 0
+  index: -1
+Ray_Up_10
+  rotate: false
+  xy: 2, 260
+  size: 250, 250
+  orig: 250, 250
+  offset: 0, 0
+  index: -1
+Ray_Up_12
+  rotate: false
+  xy: 2, 8
+  size: 250, 250
+  orig: 250, 250
+  offset: 0, 0
+  index: -1
+W_jaw
+  rotate: false
+  xy: 171, 1083
+  size: 124, 137
+  orig: 124, 137
+  offset: 0, 0
+  index: -1
+blink_1
+  rotate: true
+  xy: 1646, 1645
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+blink_2
+  rotate: false
+  xy: 1673, 1676
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+blink_3
+  rotate: false
+  xy: 210, 1578
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+blink_4
+  rotate: false
+  xy: 2005, 1886
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+blink_5
+  rotate: false
+  xy: 171, 887
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+g_body
+  rotate: false
+  xy: 440, 1799
+  size: 403, 240
+  orig: 403, 240
+  offset: 0, 0
+  index: -1
+g_head1
+  rotate: false
+  xy: 1061, 1589
+  size: 206, 180
+  orig: 206, 180
+  offset: 0, 0
+  index: -1
+g_head2
+  rotate: false
+  xy: 1468, 1678
+  size: 203, 192
+  orig: 203, 192
+  offset: 0, 0
+  index: -1
+g_jaw
+  rotate: true
+  xy: 1465, 1554
+  size: 122, 179
+  orig: 122, 179
+  offset: 0, 0
+  index: -1
+g_liquid
+  rotate: true
+  xy: 1875, 1695
+  size: 175, 161
+  orig: 175, 161
+  offset: 0, 0
+  index: -1
+g_neck
+  rotate: false
+  xy: 2, 1568
+  size: 206, 471
+  orig: 206, 471
+  offset: 0, 0
+  index: -1
+g_tongue
+  rotate: false
+  xy: 2005, 1913
+  size: 36, 126
+  orig: 36, 126
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 171, 914
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+iris_glow
+  rotate: false
+  xy: 248, 1035
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+lightning_strike_00
+  rotate: false
+  xy: 2, 1166
+  size: 167, 400
+  orig: 167, 400
+  offset: 0, 0
+  index: -1
+lightning_strike_01
+  rotate: true
+  xy: 440, 1630
+  size: 167, 400
+  orig: 167, 400
+  offset: 0, 0
+  index: -1
+lightning_strike_02
+  rotate: true
+  xy: 1201, 1872
+  size: 167, 400
+  orig: 167, 400
+  offset: 0, 0
+  index: -1
+lightning_strike_04
+  rotate: false
+  xy: 2, 764
+  size: 167, 400
+  orig: 167, 400
+  offset: 0, 0
+  index: -1
+lightning_strike_05
+  rotate: true
+  xy: 1603, 1872
+  size: 167, 400
+  orig: 167, 400
+  offset: 0, 0
+  index: -1
+lightning_strike_06
+  rotate: true
+  xy: 1673, 1703
+  size: 167, 200
+  orig: 167, 200
+  offset: 0, 0
+  index: -1
+stone_wave
+  rotate: false
+  xy: 1201, 1795
+  size: 265, 75
+  orig: 265, 75
+  offset: 0, 0
+  index: -1
+w_body
+  rotate: false
+  xy: 845, 1771
+  size: 354, 268
+  orig: 354, 268
+  offset: 0, 0
+  index: -1
+w_head1
+  rotate: true
+  xy: 1269, 1589
+  size: 204, 194
+  orig: 204, 194
+  offset: 0, 0
+  index: -1
+w_head2
+  rotate: true
+  xy: 171, 1387
+  size: 179, 150
+  orig: 179, 150
+  offset: 0, 0
+  index: -1
+w_liquid
+  rotate: true
+  xy: 171, 1222
+  size: 163, 126
+  orig: 163, 126
+  offset: 0, 0
+  index: -1
+w_neck
+  rotate: false
+  xy: 210, 1605
+  size: 228, 434
+  orig: 228, 434
+  offset: 0, 0
+  index: -1
+w_tail
+  rotate: false
+  xy: 842, 1598
+  size: 217, 171
+  orig: 217, 171
+  offset: 0, 0
+  index: -1
+w_tongue
+  rotate: false
+  xy: 171, 974
+  size: 75, 107
+  orig: 75, 107
+  offset: 0, 0
+  index: -1

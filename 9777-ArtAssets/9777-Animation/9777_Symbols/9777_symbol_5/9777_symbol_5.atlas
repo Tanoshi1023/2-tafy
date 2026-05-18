@@ -1,0 +1,132 @@
+
+9777_symbol_5.png
+size: 696,696
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cane_bg
+  rotate: false
+  xy: 2, 86
+  size: 332, 301
+  orig: 332, 301
+  offset: 0, 0
+  index: -1
+cane_frame
+  rotate: false
+  xy: 2, 389
+  size: 334, 305
+  orig: 334, 305
+  offset: 0, 0
+  index: -1
+cane_gold
+  rotate: false
+  xy: 336, 102
+  size: 181, 200
+  orig: 181, 200
+  offset: 0, 0
+  index: -1
+cane_gold_add
+  rotate: false
+  xy: 519, 122
+  size: 171, 180
+  orig: 171, 180
+  offset: 0, 0
+  index: -1
+cane_light_burst
+  rotate: true
+  xy: 338, 457
+  size: 237, 319
+  orig: 237, 319
+  offset: 0, 0
+  index: -1
+cane_red
+  rotate: false
+  xy: 561, 384
+  size: 57, 71
+  orig: 57, 71
+  offset: 0, 0
+  index: -1
+cane_red_add
+  rotate: true
+  xy: 232, 37
+  size: 47, 61
+  orig: 47, 61
+  offset: 0, 0
+  index: -1
+cane_ring_L_back
+  rotate: true
+  xy: 659, 646
+  size: 48, 24
+  orig: 48, 24
+  offset: 0, 0
+  index: -1
+cane_ring_L_front
+  rotate: true
+  xy: 620, 397
+  size: 58, 36
+  orig: 58, 36
+  offset: 0, 0
+  index: -1
+cane_ring_L_front_add
+  rotate: true
+  xy: 658, 397
+  size: 58, 36
+  orig: 58, 36
+  offset: 0, 0
+  index: -1
+cane_ring_L_shadow
+  rotate: false
+  xy: 166, 43
+  size: 64, 41
+  orig: 64, 41
+  offset: 0, 0
+  index: -1
+cane_ring_R_back
+  rotate: true
+  xy: 128, 13
+  size: 28, 61
+  orig: 28, 61
+  offset: 0, 0
+  index: -1
+cane_ring_R_front
+  rotate: true
+  xy: 2, 2
+  size: 39, 61
+  orig: 39, 61
+  offset: 0, 0
+  index: -1
+cane_ring_R_front_add
+  rotate: true
+  xy: 65, 2
+  size: 39, 61
+  orig: 39, 61
+  offset: 0, 0
+  index: -1
+cane_ring_R_shadow
+  rotate: false
+  xy: 561, 315
+  size: 46, 67
+  orig: 46, 67
+  offset: 0, 0
+  index: -1
+cane_stick
+  rotate: true
+  xy: 338, 304
+  size: 151, 221
+  orig: 151, 221
+  offset: 0, 0
+  index: -1
+cane_stick_add
+  rotate: true
+  xy: 2, 43
+  size: 41, 162
+  orig: 41, 162
+  offset: 0, 0
+  index: -1
+eff_particle
+  rotate: false
+  xy: 295, 28
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1

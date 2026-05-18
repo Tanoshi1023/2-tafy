@@ -1,0 +1,34 @@
+
+9777_water_bg_main.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+stone
+  rotate: false
+  xy: 2, 198
+  size: 430, 196
+  orig: 430, 196
+  offset: 0, 0
+  index: -1
+water
+  rotate: false
+  xy: 2, 478
+  size: 614, 136
+  orig: 614, 136
+  offset: 0, 0
+  index: -1
+wave_big
+  rotate: false
+  xy: 2, 396
+  size: 608, 80
+  orig: 608, 80
+  offset: 0, 0
+  index: -1
+wave_small
+  rotate: false
+  xy: 2, 71
+  size: 418, 125
+  orig: 418, 125
+  offset: 0, 0
+  index: -1

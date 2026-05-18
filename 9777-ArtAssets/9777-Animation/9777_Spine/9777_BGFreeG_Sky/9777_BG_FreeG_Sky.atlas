@@ -1,0 +1,55 @@
+
+9777_BG_FreeG_Sky.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lightning_1
+  rotate: true
+  xy: 1214, 1609
+  size: 363, 496
+  orig: 363, 496
+  offset: 0, 0
+  index: -1
+lightning_2
+  rotate: false
+  xy: 2, 460
+  size: 336, 424
+  orig: 336, 424
+  offset: 0, 0
+  index: -1
+lightning_3
+  rotate: false
+  xy: 1712, 1647
+  size: 262, 325
+  orig: 262, 325
+  offset: 0, 0
+  index: -1
+lightning_4
+  rotate: false
+  xy: 2, 1175
+  size: 1063, 401
+  orig: 1063, 401
+  offset: 0, 0
+  index: -1
+lightning_5
+  rotate: false
+  xy: 518, 970
+  size: 165, 203
+  orig: 165, 203
+  offset: 0, 0
+  index: -1
+lightning_6
+  rotate: false
+  xy: 2, 886
+  size: 514, 287
+  orig: 514, 287
+  offset: 0, 0
+  index: -1
+sang
+  rotate: false
+  xy: 2, 1578
+  size: 1210, 394
+  orig: 1210, 394
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,223 @@
+
+9777_Symbol_3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_Green
+  rotate: false
+  xy: 2, 475
+  size: 157, 141
+  orig: 157, 141
+  offset: 0, 0
+  index: -1
+BG_Green_Add
+  rotate: false
+  xy: 357, 879
+  size: 157, 141
+  orig: 157, 141
+  offset: 0, 0
+  index: -1
+G_Jaw
+  rotate: true
+  xy: 67, 218
+  size: 88, 45
+  orig: 88, 45
+  offset: 0, 0
+  index: -1
+G_arm_R
+  rotate: true
+  xy: 662, 894
+  size: 59, 85
+  orig: 59, 85
+  offset: 0, 0
+  index: -1
+G_bangs
+  rotate: false
+  xy: 662, 955
+  size: 90, 65
+  orig: 90, 65
+  offset: 0, 0
+  index: -1
+G_body
+  rotate: true
+  xy: 516, 900
+  size: 120, 144
+  orig: 120, 144
+  offset: 0, 0
+  index: -1
+G_eyeW_L
+  rotate: true
+  xy: 143, 451
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+G_eyeW_R
+  rotate: false
+  xy: 177, 643
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+G_eye_L
+  rotate: false
+  xy: 55, 193
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+G_eye_R
+  rotate: false
+  xy: 67, 206
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+G_hair_NL
+  rotate: true
+  xy: 516, 879
+  size: 19, 97
+  orig: 19, 97
+  offset: 0, 0
+  index: -1
+G_hair_NR
+  rotate: false
+  xy: 177, 658
+  size: 21, 117
+  orig: 21, 117
+  offset: 0, 0
+  index: -1
+G_hand_L
+  rotate: true
+  xy: 754, 956
+  size: 64, 91
+  orig: 64, 91
+  offset: 0, 0
+  index: -1
+G_hand_R1
+  rotate: false
+  xy: 2, 2
+  size: 50, 97
+  orig: 50, 97
+  offset: 0, 0
+  index: -1
+G_hand_R2
+  rotate: true
+  xy: 326, 791
+  size: 70, 37
+  orig: 70, 37
+  offset: 0, 0
+  index: -1
+G_head
+  rotate: true
+  xy: 205, 781
+  size: 80, 119
+  orig: 80, 119
+  offset: 0, 0
+  index: -1
+G_long_hair_1
+  rotate: false
+  xy: 2, 308
+  size: 103, 165
+  orig: 103, 165
+  offset: 0, 0
+  index: -1
+G_long_hair_2
+  rotate: false
+  xy: 205, 863
+  size: 150, 157
+  orig: 150, 157
+  offset: 0, 0
+  index: -1
+G_sleeve_2
+  rotate: false
+  xy: 2, 101
+  size: 51, 102
+  orig: 51, 102
+  offset: 0, 0
+  index: -1
+G_sleeve_R1
+  rotate: false
+  xy: 2, 205
+  size: 63, 101
+  orig: 63, 101
+  offset: 0, 0
+  index: -1
+G_snake
+  rotate: false
+  xy: 2, 777
+  size: 201, 243
+  orig: 201, 243
+  offset: 0, 0
+  index: -1
+G_snake_BeardL1
+  rotate: false
+  xy: 468, 849
+  size: 58, 28
+  orig: 58, 28
+  offset: 0, 0
+  index: -1
+G_snake_BeardL2
+  rotate: false
+  xy: 365, 829
+  size: 49, 48
+  orig: 49, 48
+  offset: 0, 0
+  index: -1
+G_snake_BeardR1
+  rotate: false
+  xy: 161, 588
+  size: 12, 28
+  orig: 12, 28
+  offset: 0, 0
+  index: -1
+G_snake_BeardR2
+  rotate: true
+  xy: 528, 847
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+G_tongue
+  rotate: true
+  xy: 365, 797
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+Gsnake_head
+  rotate: false
+  xy: 847, 963
+  size: 93, 57
+  orig: 93, 57
+  offset: 0, 0
+  index: -1
+Gsnake_jaw2
+  rotate: false
+  xy: 942, 945
+  size: 76, 75
+  orig: 76, 75
+  offset: 0, 0
+  index: -1
+Gsnake_tongue
+  rotate: false
+  xy: 107, 344
+  size: 34, 129
+  orig: 34, 129
+  offset: 0, 0
+  index: -1
+frame_Green
+  rotate: false
+  xy: 2, 618
+  size: 173, 157
+  orig: 173, 157
+  offset: 0, 0
+  index: -1
+saliva
+  rotate: false
+  xy: 416, 831
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1

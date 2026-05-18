@@ -1,0 +1,41 @@
+
+9777_Symbol_R_Thunder.png
+size: 818,818
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+thunder/thunder_00
+  rotate: false
+  xy: 2, 546
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_02
+  rotate: false
+  xy: 2, 274
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_04
+  rotate: false
+  xy: 274, 546
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_06
+  rotate: false
+  xy: 2, 2
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+thunder/thunder_08
+  rotate: false
+  xy: 274, 274
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1

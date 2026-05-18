@@ -262,7 +262,7 @@
       "__id__": 1
     },
     "component": "",
-    "_componentId": "5f30eKQtbFPX5iYuXMFqQj0",
+    "_componentId": "8a54dzAMGtFC7u/75bb5iNv",
     "handler": "onClick",
     "customEventData": ""
   },
@@ -927,7 +927,7 @@
     "nestedPrefabInstanceRoots": null
   },
   {
-    "__type__": "5f30eKQtbFPX5iYuXMFqQj0",
+    "__type__": "8a54dzAMGtFC7u/75bb5iNv",
     "_name": "",
     "_objFlags": 0,
     "node": {

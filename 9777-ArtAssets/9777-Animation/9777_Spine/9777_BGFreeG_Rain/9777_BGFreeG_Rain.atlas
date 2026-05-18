@@ -1,0 +1,13 @@
+
+9777_BGFreeG_Rain.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rain1
+  rotate: false
+  xy: 2, 276
+  size: 798, 522
+  orig: 798, 522
+  offset: 0, 0
+  index: -1

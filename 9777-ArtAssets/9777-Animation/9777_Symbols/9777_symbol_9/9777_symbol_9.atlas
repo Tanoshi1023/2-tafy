@@ -1,0 +1,41 @@
+
+9777_symbol_9.png
+size: 612,612
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+umbrella_back
+  rotate: false
+  xy: 337, 199
+  size: 245, 192
+  orig: 245, 192
+  offset: 0, 0
+  index: -1
+umbrella_bg
+  rotate: false
+  xy: 2, 2
+  size: 332, 301
+  orig: 332, 301
+  offset: 0, 0
+  index: -1
+umbrella_frame
+  rotate: false
+  xy: 2, 305
+  size: 333, 305
+  orig: 333, 305
+  offset: 0, 0
+  index: -1
+umbrella_front
+  rotate: false
+  xy: 336, 22
+  size: 233, 175
+  orig: 233, 175
+  offset: 0, 0
+  index: -1
+umbrella_stick
+  rotate: true
+  xy: 337, 393
+  size: 217, 260
+  orig: 217, 260
+  offset: 0, 0
+  index: -1

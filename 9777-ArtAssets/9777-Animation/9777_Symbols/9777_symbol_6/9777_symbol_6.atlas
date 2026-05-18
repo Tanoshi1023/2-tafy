@@ -1,0 +1,139 @@
+
+9777_symbol_6.png
+size: 614,614
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+decanter
+  rotate: false
+  xy: 337, 369
+  size: 176, 243
+  orig: 176, 243
+  offset: 0, 0
+  index: -1
+decanter_bg
+  rotate: false
+  xy: 2, 2
+  size: 332, 303
+  orig: 332, 303
+  offset: 0, 0
+  index: -1
+decanter_fabric
+  rotate: false
+  xy: 336, 39
+  size: 101, 76
+  orig: 101, 76
+  offset: 0, 0
+  index: -1
+decanter_fabric_shadow
+  rotate: true
+  xy: 515, 505
+  size: 107, 82
+  orig: 107, 82
+  offset: 0, 0
+  index: -1
+decanter_frame
+  rotate: false
+  xy: 2, 307
+  size: 333, 305
+  orig: 333, 305
+  offset: 0, 0
+  index: -1
+decanter_gold
+  rotate: false
+  xy: 336, 117
+  size: 107, 112
+  orig: 107, 112
+  offset: 0, 0
+  index: -1
+decanter_gold_add
+  rotate: true
+  xy: 337, 231
+  size: 136, 141
+  orig: 136, 141
+  offset: 0, 0
+  index: -1
+decanter_lid
+  rotate: false
+  xy: 445, 176
+  size: 61, 47
+  orig: 61, 47
+  offset: 0, 0
+  index: -1
+decanter_lid_shadow
+  rotate: true
+  xy: 480, 225
+  size: 67, 53
+  orig: 67, 53
+  offset: 0, 0
+  index: -1
+decanter_rope_1
+  rotate: true
+  xy: 515, 416
+  size: 87, 45
+  orig: 87, 45
+  offset: 0, 0
+  index: -1
+decanter_rope_L
+  rotate: false
+  xy: 445, 150
+  size: 47, 24
+  orig: 47, 24
+  offset: 0, 0
+  index: -1
+decanter_rope_L_shadow
+  rotate: false
+  xy: 336, 7
+  size: 53, 30
+  orig: 53, 30
+  offset: 0, 0
+  index: -1
+decanter_rope_R
+  rotate: true
+  xy: 508, 196
+  size: 27, 24
+  orig: 27, 24
+  offset: 0, 0
+  index: -1
+decanter_rope_bow_L
+  rotate: true
+  xy: 391, 9
+  size: 28, 38
+  orig: 28, 38
+  offset: 0, 0
+  index: -1
+decanter_rope_bow_L_shadow
+  rotate: false
+  xy: 515, 370
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+decanter_rope_bow_R
+  rotate: false
+  xy: 445, 119
+  size: 26, 29
+  orig: 26, 29
+  offset: 0, 0
+  index: -1
+decanter_rope_knot
+  rotate: false
+  xy: 562, 419
+  size: 19, 15
+  orig: 19, 15
+  offset: 0, 0
+  index: -1
+decanter_tag
+  rotate: true
+  xy: 562, 436
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+decanter_tag_shadow
+  rotate: true
+  xy: 480, 294
+  size: 73, 56
+  orig: 73, 56
+  offset: 0, 0
+  index: -1

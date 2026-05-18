@@ -1,0 +1,167 @@
+
+9777_UI_Jackpot_Frame_Grand.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_Grand
+  rotate: false
+  xy: 650, 749
+  size: 236, 100
+  orig: 236, 100
+  offset: 0, 0
+  index: -1
+BG_Grand-add
+  rotate: false
+  xy: 2, 257
+  size: 236, 100
+  orig: 236, 100
+  offset: 0, 0
+  index: -1
+BG_Major
+  rotate: false
+  xy: 2, 171
+  size: 217, 84
+  orig: 217, 84
+  offset: 0, 0
+  index: -1
+BG_Major-add
+  rotate: false
+  xy: 2, 85
+  size: 217, 84
+  orig: 217, 84
+  offset: 0, 0
+  index: -1
+BG_Mini
+  rotate: false
+  xy: 2, 22
+  size: 183, 61
+  orig: 183, 61
+  offset: 0, 0
+  index: -1
+BG_Mini-add
+  rotate: true
+  xy: 937, 838
+  size: 183, 61
+  orig: 183, 61
+  offset: 0, 0
+  index: -1
+BG_Minor
+  rotate: false
+  xy: 306, 497
+  size: 188, 66
+  orig: 188, 66
+  offset: 0, 0
+  index: -1
+BG_Minor-add
+  rotate: false
+  xy: 650, 681
+  size: 188, 66
+  orig: 188, 66
+  offset: 0, 0
+  index: -1
+Frame
+  rotate: false
+  xy: 2, 359
+  size: 274, 123
+  orig: 274, 123
+  offset: 0, 0
+  index: -1
+Frame_Grand
+  rotate: false
+  xy: 2, 484
+  size: 302, 186
+  orig: 302, 186
+  offset: 0, 0
+  index: -1
+Paticel
+  rotate: false
+  xy: 2, 2
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+Paticel_1
+  rotate: false
+  xy: 840, 701
+  size: 38, 46
+  orig: 38, 46
+  offset: 0, 0
+  index: -1
+framefGr_bf
+  rotate: false
+  xy: 650, 851
+  size: 285, 170
+  orig: 285, 170
+  offset: 0, 0
+  index: -1
+framefbf
+  rotate: false
+  xy: 306, 565
+  size: 256, 105
+  orig: 256, 105
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 672
+  size: 646, 349
+  orig: 646, 349
+  offset: 0, 0
+  index: -1
+text_Grand
+  rotate: true
+  xy: 221, 81
+  size: 174, 45
+  orig: 174, 45
+  offset: 0, 0
+  index: -1
+text_Grand_add
+  rotate: false
+  xy: 306, 450
+  size: 174, 45
+  orig: 174, 45
+  offset: 0, 0
+  index: -1
+text_Major
+  rotate: false
+  xy: 278, 406
+  size: 155, 42
+  orig: 155, 42
+  offset: 0, 0
+  index: -1
+text_Major_add
+  rotate: false
+  xy: 278, 362
+  size: 155, 42
+  orig: 155, 42
+  offset: 0, 0
+  index: -1
+text_Mini
+  rotate: true
+  xy: 888, 755
+  size: 94, 41
+  orig: 94, 41
+  offset: 0, 0
+  index: -1
+text_Mini_add
+  rotate: true
+  xy: 240, 263
+  size: 94, 41
+  orig: 94, 41
+  offset: 0, 0
+  index: -1
+text_Minor
+  rotate: false
+  xy: 650, 633
+  size: 148, 46
+  orig: 148, 46
+  offset: 0, 0
+  index: -1
+text_Minor_add
+  rotate: true
+  xy: 564, 522
+  size: 148, 46
+  orig: 148, 46
+  offset: 0, 0
+  index: -1

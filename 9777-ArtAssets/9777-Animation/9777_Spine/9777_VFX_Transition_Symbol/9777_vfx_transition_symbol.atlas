@@ -1,0 +1,83 @@
+
+9777_vfx_transition_symbol.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 604, 221
+  size: 583, 581
+  orig: 583, 581
+  offset: 0, 0
+  index: -1
+lightning_impact_24
+  rotate: false
+  xy: 2, 1406
+  size: 600, 600
+  orig: 600, 600
+  offset: 0, 0
+  index: -1
+lightning_impact_25
+  rotate: false
+  xy: 2, 804
+  size: 600, 600
+  orig: 600, 600
+  offset: 0, 0
+  index: -1
+lightning_impact_26
+  rotate: false
+  xy: 604, 1406
+  size: 600, 600
+  orig: 600, 600
+  offset: 0, 0
+  index: -1
+lightning_impact_27
+  rotate: false
+  xy: 2, 202
+  size: 600, 600
+  orig: 600, 600
+  offset: 0, 0
+  index: -1
+lightning_impact_28
+  rotate: false
+  xy: 604, 804
+  size: 600, 600
+  orig: 600, 600
+  offset: 0, 0
+  index: -1
+lightning_impact_29
+  rotate: false
+  xy: 1206, 1406
+  size: 600, 600
+  orig: 600, 600
+  offset: 0, 0
+  index: -1
+particle_impact_05
+  rotate: false
+  xy: 1206, 1004
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+particle_impact_06
+  rotate: false
+  xy: 1206, 602
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+particle_impact_07
+  rotate: false
+  xy: 1189, 200
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+particle_impact_08
+  rotate: false
+  xy: 1608, 1004
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1

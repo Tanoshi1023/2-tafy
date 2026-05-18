@@ -1,0 +1,104 @@
+
+9777_symbol_7.png
+size: 614,612
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+brooch_bg
+  rotate: false
+  xy: 2, 2
+  size: 333, 301
+  orig: 333, 301
+  offset: 0, 0
+  index: -1
+brooch_frame
+  rotate: false
+  xy: 2, 305
+  size: 333, 305
+  orig: 333, 305
+  offset: 0, 0
+  index: -1
+snake
+  rotate: false
+  xy: 496, 255
+  size: 110, 122
+  orig: 110, 122
+  offset: 0, 0
+  index: -1
+snake_back_1
+  rotate: false
+  xy: 526, 479
+  size: 39, 42
+  orig: 39, 42
+  offset: 0, 0
+  index: -1
+snake_back_2
+  rotate: false
+  xy: 496, 149
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+snake_eye
+  rotate: false
+  xy: 569, 571
+  size: 6, 9
+  orig: 6, 9
+  offset: 0, 0
+  index: -1
+snake_front_1
+  rotate: false
+  xy: 496, 176
+  size: 50, 77
+  orig: 50, 77
+  offset: 0, 0
+  index: -1
+snake_front_2
+  rotate: false
+  xy: 526, 523
+  size: 41, 87
+  orig: 41, 87
+  offset: 0, 0
+  index: -1
+snake_front_3
+  rotate: true
+  xy: 569, 582
+  size: 28, 43
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+snake_sclera
+  rotate: false
+  xy: 548, 239
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+snake_sclera_add
+  rotate: false
+  xy: 337, 3
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+snake_shadow
+  rotate: false
+  xy: 337, 379
+  size: 187, 231
+  orig: 187, 231
+  offset: 0, 0
+  index: -1
+snake_stick
+  rotate: true
+  xy: 337, 17
+  size: 127, 185
+  orig: 127, 185
+  offset: 0, 0
+  index: -1
+snake_stick_add
+  rotate: false
+  xy: 337, 146
+  size: 157, 231
+  orig: 157, 231
+  offset: 0, 0
+  index: -1

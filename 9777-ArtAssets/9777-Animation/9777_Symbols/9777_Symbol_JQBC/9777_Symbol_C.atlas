@@ -1,0 +1,68 @@
+9777_Symbol_JQBC.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Frame
+  rotate: true
+  xy: 2, 2
+  size: 165, 152
+  orig: 165, 152
+  offset: 0, 0
+  index: -1
+Symbol_B
+  rotate: false
+  xy: 2, 760
+  size: 194, 192
+  orig: 194, 192
+  offset: 0, 0
+  index: -1
+Symbol_B_Glow
+  rotate: false
+  xy: 2, 566
+  size: 194, 192
+  orig: 194, 192
+  offset: 0, 0
+  index: -1
+Symbol_C
+  rotate: false
+  xy: 198, 578
+  size: 174, 190
+  orig: 174, 190
+  offset: 0, 0
+  index: -1
+Symbol_C_Glow
+  rotate: true
+  xy: 399, 778
+  size: 174, 190
+  orig: 174, 190
+  offset: 0, 0
+  index: -1
+Symbol_J
+  rotate: false
+  xy: 198, 770
+  size: 199, 182
+  orig: 199, 182
+  offset: 0, 0
+  index: -1
+Symbol_J_Glow
+  rotate: true
+  xy: 2, 365
+  size: 199, 182
+  orig: 199, 182
+  offset: 0, 0
+  index: -1
+Symbol_Q
+  rotate: false
+  xy: 2, 169
+  size: 161, 194
+  orig: 161, 194
+  offset: 0, 0
+  index: -1
+Symbol_Q_Glow
+  rotate: true
+  xy: 591, 791
+  size: 161, 194
+  orig: 161, 194
+  offset: 0, 0
+  index: -1

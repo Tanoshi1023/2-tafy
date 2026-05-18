@@ -1,0 +1,62 @@
+
+9777_BGFreeG_Wave.png
+size: 2030,2028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BGwave
+  rotate: false
+  xy: 2, 1344
+  size: 2026, 682
+  orig: 2026, 682
+  offset: 0, 0
+  index: -1
+Wave_1
+  rotate: false
+  xy: 561, 915
+  size: 864, 182
+  orig: 864, 182
+  offset: 0, 0
+  index: -1
+Wave_5
+  rotate: false
+  xy: 2, 1099
+  size: 1320, 243
+  orig: 1320, 243
+  offset: 0, 0
+  index: -1
+Wave_6
+  rotate: false
+  xy: 2, 335
+  size: 462, 227
+  orig: 462, 227
+  offset: 0, 0
+  index: -1
+Wave_Stone
+  rotate: false
+  xy: 561, 770
+  size: 319, 143
+  orig: 319, 143
+  offset: 0, 0
+  index: -1
+rock
+  rotate: false
+  xy: 2, 564
+  size: 557, 533
+  orig: 557, 533
+  offset: 0, 0
+  index: -1
+stone_bg
+  rotate: false
+  xy: 2, 237
+  size: 211, 96
+  orig: 211, 96
+  offset: 0, 0
+  index: -1
+stone_wave
+  rotate: false
+  xy: 1324, 1217
+  size: 441, 125
+  orig: 441, 125
+  offset: 0, 0
+  index: -1

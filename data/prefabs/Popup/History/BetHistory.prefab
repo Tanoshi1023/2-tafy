@@ -2412,7 +2412,7 @@
       "__id__": 49
     },
     "cellPrefab": {
-      "__uuid__": "071ced64-20bd-4a68-9fba-e0b8cb3f96f1",
+      "__uuid__": "802725f5-bbcd-4a78-9f0a-3209d65000a7",
       "__expectedType__": "cc.Prefab"
     },
     "_id": ""
@@ -6380,7 +6380,7 @@
     "fileId": "82CsNv8qhMF73XCtrKw4re"
   },
   {
-    "__type__": "bbf58emmfNPHrZCdYayJ2Hs",
+    "__type__": "c83cfhY3yJJeJPqgz7LCNSl",
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -6608,7 +6608,7 @@
     "fileId": "7anCeoyhhLo5F4yZe6THxO"
   },
   {
-    "__type__": "bbf58emmfNPHrZCdYayJ2Hs",
+    "__type__": "c83cfhY3yJJeJPqgz7LCNSl",
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -6836,7 +6836,7 @@
     "fileId": "93ZKY2F9hM65tRALeEVaO7"
   },
   {
-    "__type__": "bbf58emmfNPHrZCdYayJ2Hs",
+    "__type__": "c83cfhY3yJJeJPqgz7LCNSl",
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -8193,7 +8193,7 @@
       "__id__": 373
     },
     "scrollItem": {
-      "__uuid__": "01f921ef-87f1-4def-856a-cb77f84bf2bf",
+      "__uuid__": "2742f8df-4031-40df-8e1b-e550febeba48",
       "__expectedType__": "cc.Prefab"
     },
     "scrollView": {

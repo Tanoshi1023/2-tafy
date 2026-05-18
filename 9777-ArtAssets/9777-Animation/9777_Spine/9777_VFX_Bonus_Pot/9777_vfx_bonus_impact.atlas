@@ -1,0 +1,104 @@
+
+9777_vfx_bonus_pot.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eclectric_1
+  rotate: false
+  xy: 174, 973
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+eclectric_2
+  rotate: false
+  xy: 476, 973
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+eclectric_3
+  rotate: false
+  xy: 174, 671
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+particle
+  rotate: false
+  xy: 476, 775
+  size: 187, 196
+  orig: 187, 196
+  offset: 0, 0
+  index: -1
+shock_00
+  rotate: false
+  xy: 2, 767
+  size: 170, 587
+  orig: 170, 587
+  offset: 0, 0
+  index: -1
+shock_01
+  rotate: false
+  xy: 2, 1356
+  size: 174, 588
+  orig: 174, 588
+  offset: 0, 0
+  index: -1
+shock_02
+  rotate: false
+  xy: 2, 178
+  size: 134, 587
+  orig: 134, 587
+  offset: 0, 0
+  index: -1
+shock_03
+  rotate: true
+  xy: 769, 1814
+  size: 130, 587
+  orig: 130, 587
+  offset: 0, 0
+  index: -1
+shock_04
+  rotate: true
+  xy: 178, 1659
+  size: 132, 587
+  orig: 132, 587
+  offset: 0, 0
+  index: -1
+shock_05
+  rotate: true
+  xy: 178, 1527
+  size: 130, 587
+  orig: 130, 587
+  offset: 0, 0
+  index: -1
+shock_06
+  rotate: true
+  xy: 1358, 1815
+  size: 129, 588
+  orig: 129, 588
+  offset: 0, 0
+  index: -1
+shock_07
+  rotate: true
+  xy: 178, 1401
+  size: 124, 588
+  orig: 124, 588
+  offset: 0, 0
+  index: -1
+shock_08
+  rotate: true
+  xy: 178, 1275
+  size: 124, 588
+  orig: 124, 588
+  offset: 0, 0
+  index: -1
+shock_09
+  rotate: true
+  xy: 178, 1793
+  size: 151, 589
+  orig: 151, 589
+  offset: 0, 0
+  index: -1

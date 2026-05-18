@@ -1,0 +1,48 @@
+
+9777_vfx_trigger_bonus.png
+size: 502,502
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+electric
+  rotate: false
+  xy: 2, 330
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+explose_00
+  rotate: false
+  xy: 2, 163
+  size: 164, 165
+  orig: 164, 165
+  offset: 0, 0
+  index: -1
+explose_01
+  rotate: false
+  xy: 174, 335
+  size: 164, 165
+  orig: 164, 165
+  offset: 0, 0
+  index: -1
+explose_02
+  rotate: false
+  xy: 168, 163
+  size: 164, 165
+  orig: 164, 165
+  offset: 0, 0
+  index: -1
+explose_03
+  rotate: false
+  xy: 334, 168
+  size: 164, 165
+  orig: 164, 165
+  offset: 0, 0
+  index: -1
+explose_04
+  rotate: true
+  xy: 334, 2
+  size: 164, 165
+  orig: 164, 165
+  offset: 0, 0
+  index: -1

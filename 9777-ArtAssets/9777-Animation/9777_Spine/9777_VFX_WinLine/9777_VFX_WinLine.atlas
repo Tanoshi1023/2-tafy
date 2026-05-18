@@ -1,0 +1,118 @@
+
+9777_VFX_WinLine.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Particle_Flare
+  rotate: false
+  xy: 2, 2
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_00
+  rotate: false
+  xy: 2, 726
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_01
+  rotate: false
+  xy: 2, 494
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_02
+  rotate: false
+  xy: 216, 726
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_03
+  rotate: false
+  xy: 2, 262
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_04
+  rotate: false
+  xy: 216, 494
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_05
+  rotate: false
+  xy: 430, 726
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_06
+  rotate: false
+  xy: 2, 30
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_07
+  rotate: false
+  xy: 216, 262
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_08
+  rotate: false
+  xy: 430, 494
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_09
+  rotate: false
+  xy: 644, 726
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_10
+  rotate: false
+  xy: 216, 30
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_11
+  rotate: false
+  xy: 430, 262
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_12
+  rotate: false
+  xy: 644, 494
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_13
+  rotate: false
+  xy: 430, 30
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1
+WinLine2/win_line2_14
+  rotate: false
+  xy: 644, 262
+  size: 212, 230
+  orig: 212, 230
+  offset: 0, 0
+  index: -1

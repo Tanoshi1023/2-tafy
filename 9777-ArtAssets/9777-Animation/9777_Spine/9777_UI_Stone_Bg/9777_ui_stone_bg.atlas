@@ -1,0 +1,90 @@
+
+9777_ui_stone_bg.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fabric_1
+  rotate: false
+  xy: 242, 62
+  size: 127, 130
+  orig: 127, 130
+  offset: 0, 0
+  index: -1
+fabric_2
+  rotate: true
+  xy: 129, 41
+  size: 132, 111
+  orig: 132, 111
+  offset: 0, 0
+  index: -1
+fabric_3
+  rotate: false
+  xy: 223, 353
+  size: 141, 153
+  orig: 141, 153
+  offset: 0, 0
+  index: -1
+fabric_4
+  rotate: false
+  xy: 223, 194
+  size: 130, 157
+  orig: 130, 157
+  offset: 0, 0
+  index: -1
+fabric_5
+  rotate: false
+  xy: 366, 363
+  size: 127, 143
+  orig: 127, 143
+  offset: 0, 0
+  index: -1
+fabric_6
+  rotate: false
+  xy: 2, 2
+  size: 125, 171
+  orig: 125, 171
+  offset: 0, 0
+  index: -1
+fabric_text_1
+  rotate: false
+  xy: 129, 8
+  size: 50, 31
+  orig: 50, 31
+  offset: 0, 0
+  index: -1
+fabric_text_2
+  rotate: true
+  xy: 445, 288
+  size: 73, 46
+  orig: 73, 46
+  offset: 0, 0
+  index: -1
+fabric_text_3
+  rotate: true
+  xy: 371, 84
+  size: 73, 67
+  orig: 73, 67
+  offset: 0, 0
+  index: -1
+rock_1
+  rotate: false
+  xy: 371, 159
+  size: 72, 202
+  orig: 72, 202
+  offset: 0, 0
+  index: -1
+rock_2
+  rotate: false
+  xy: 2, 175
+  size: 219, 331
+  orig: 219, 331
+  offset: 0, 0
+  index: -1
+text
+  rotate: false
+  xy: 445, 233
+  size: 53, 53
+  orig: 53, 53
+  offset: 0, 0
+  index: -1

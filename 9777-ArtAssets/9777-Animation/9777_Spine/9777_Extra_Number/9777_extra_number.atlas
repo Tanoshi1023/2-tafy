@@ -1,0 +1,20 @@
+
+9777_extra_number.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+number_bg
+  rotate: false
+  xy: 2, 134
+  size: 171, 37
+  orig: 171, 37
+  offset: 0, 0
+  index: -1
+number_bg_glow
+  rotate: false
+  xy: 2, 95
+  size: 171, 37
+  orig: 171, 37
+  offset: 0, 0
+  index: -1

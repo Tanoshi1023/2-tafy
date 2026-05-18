@@ -1,0 +1,181 @@
+
+9777_Symbol_A1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg
+  rotate: true
+  xy: 451, 288
+  size: 166, 150
+  orig: 166, 150
+  offset: 0, 0
+  index: -1
+circle_1
+  rotate: false
+  xy: 2, 35
+  size: 222, 222
+  orig: 222, 222
+  offset: 0, 0
+  index: -1
+fire _00
+  rotate: false
+  xy: 634, 577
+  size: 78, 103
+  orig: 78, 103
+  offset: 0, 0
+  index: -1
+fire _01
+  rotate: false
+  xy: 634, 472
+  size: 75, 103
+  orig: 75, 103
+  offset: 0, 0
+  index: -1
+fire _02
+  rotate: false
+  xy: 557, 457
+  size: 75, 108
+  orig: 75, 108
+  offset: 0, 0
+  index: -1
+fire _03
+  rotate: true
+  xy: 805, 662
+  size: 73, 113
+  orig: 73, 113
+  offset: 0, 0
+  index: -1
+fire _04
+  rotate: false
+  xy: 557, 567
+  size: 75, 116
+  orig: 75, 116
+  offset: 0, 0
+  index: -1
+fire _05
+  rotate: true
+  xy: 557, 685
+  size: 75, 115
+  orig: 75, 115
+  offset: 0, 0
+  index: -1
+fire _06
+  rotate: false
+  xy: 714, 581
+  size: 74, 99
+  orig: 74, 99
+  offset: 0, 0
+  index: -1
+frame
+  rotate: false
+  xy: 281, 298
+  size: 168, 156
+  orig: 168, 156
+  offset: 0, 0
+  index: -1
+l_body_1
+  rotate: false
+  xy: 281, 762
+  size: 391, 249
+  orig: 391, 249
+  offset: 0, 0
+  index: -1
+l_eye
+  rotate: false
+  xy: 112, 3
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+l_hair
+  rotate: false
+  xy: 281, 456
+  size: 274, 304
+  orig: 274, 304
+  offset: 0, 0
+  index: -1
+l_hair_glow
+  rotate: true
+  xy: 674, 737
+  size: 274, 304
+  orig: 274, 304
+  offset: 0, 0
+  index: -1
+l_head
+  rotate: false
+  xy: 2, 636
+  size: 277, 375
+  orig: 277, 375
+  offset: 0, 0
+  index: -1
+l_head_glow
+  rotate: false
+  xy: 2, 259
+  size: 277, 375
+  orig: 277, 375
+  offset: 0, 0
+  index: -1
+l_teeth_down
+  rotate: false
+  xy: 920, 667
+  size: 41, 17
+  orig: 41, 17
+  offset: 0, 0
+  index: -1
+l_teeth_up
+  rotate: true
+  xy: 980, 809
+  size: 45, 20
+  orig: 45, 20
+  offset: 0, 0
+  index: -1
+l_throat
+  rotate: false
+  xy: 920, 686
+  size: 58, 49
+  orig: 58, 49
+  offset: 0, 0
+  index: -1
+l_tongue
+  rotate: false
+  xy: 281, 264
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+spark
+  rotate: true
+  xy: 226, 31
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+text_1_glow
+  rotate: false
+  xy: 2, 2
+  size: 108, 31
+  orig: 108, 31
+  offset: 0, 0
+  index: -1
+text_2_glow
+  rotate: true
+  xy: 980, 856
+  size: 155, 30
+  orig: 155, 30
+  offset: 0, 0
+  index: -1
+text_s1
+  rotate: false
+  xy: 674, 682
+  size: 129, 53
+  orig: 129, 53
+  offset: 0, 0
+  index: -1
+text_s2
+  rotate: true
+  xy: 226, 80
+  size: 177, 51
+  orig: 177, 51
+  offset: 0, 0
+  index: -1

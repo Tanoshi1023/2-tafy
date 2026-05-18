@@ -1,0 +1,300 @@
+
+9777_UI_Mascot.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Glow_01
+  rotate: false
+  xy: 959, 1442
+  size: 126, 127
+  orig: 126, 127
+  offset: 0, 0
+  index: -1
+m_aura
+  rotate: false
+  xy: 302, 1526
+  size: 337, 517
+  orig: 337, 517
+  offset: 0, 0
+  index: -1
+m_belt
+  rotate: false
+  xy: 658, 1206
+  size: 200, 59
+  orig: 200, 59
+  offset: 0, 0
+  index: -1
+m_belt_g_1
+  rotate: true
+  xy: 302, 1443
+  size: 81, 365
+  orig: 81, 365
+  offset: 0, 0
+  index: -1
+m_belt_g_2
+  rotate: false
+  xy: 181, 484
+  size: 83, 461
+  orig: 83, 461
+  offset: 0, 0
+  index: -1
+m_belt_y_1
+  rotate: true
+  xy: 658, 1267
+  size: 54, 299
+  orig: 54, 299
+  offset: 0, 0
+  index: -1
+m_belt_y_2
+  rotate: true
+  xy: 658, 1323
+  size: 87, 303
+  orig: 87, 303
+  offset: 0, 0
+  index: -1
+m_body
+  rotate: false
+  xy: 1769, 1783
+  size: 244, 260
+  orig: 244, 260
+  offset: 0, 0
+  index: -1
+m_body_bh
+  rotate: false
+  xy: 860, 1200
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+m_eye
+  rotate: false
+  xy: 916, 1546
+  size: 30, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+m_eyebrown
+  rotate: false
+  xy: 959, 1412
+  size: 56, 28
+  orig: 56, 28
+  offset: 0, 0
+  index: -1
+m_finger_r_1
+  rotate: false
+  xy: 604, 1152
+  size: 21, 43
+  orig: 21, 43
+  offset: 0, 0
+  index: -1
+m_finger_r_2
+  rotate: false
+  xy: 2015, 1989
+  size: 20, 54
+  orig: 20, 54
+  offset: 0, 0
+  index: -1
+m_finger_r_3
+  rotate: false
+  xy: 245, 425
+  size: 19, 57
+  orig: 19, 57
+  offset: 0, 0
+  index: -1
+m_hand_l
+  rotate: false
+  xy: 1377, 1450
+  size: 82, 67
+  orig: 82, 67
+  offset: 0, 0
+  index: -1
+m_hand_r_2
+  rotate: false
+  xy: 181, 382
+  size: 62, 100
+  orig: 62, 100
+  offset: 0, 0
+  index: -1
+m_head
+  rotate: false
+  xy: 489, 1054
+  size: 113, 141
+  orig: 113, 141
+  offset: 0, 0
+  index: -1
+m_leg_l
+  rotate: true
+  xy: 266, 477
+  size: 67, 179
+  orig: 67, 179
+  offset: 0, 0
+  index: -1
+m_leg_r
+  rotate: false
+  xy: 1723, 1566
+  size: 67, 179
+  orig: 67, 179
+  offset: 0, 0
+  index: -1
+m_neck
+  rotate: true
+  xy: 1287, 1443
+  size: 74, 88
+  orig: 74, 88
+  offset: 0, 0
+  index: -1
+m_pupil
+  rotate: false
+  xy: 1473, 1734
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+m_pupil_glow
+  rotate: false
+  xy: 641, 1530
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+m_rosary_1
+  rotate: false
+  xy: 1087, 1446
+  size: 98, 123
+  orig: 98, 123
+  offset: 0, 0
+  index: -1
+m_rosary_2
+  rotate: true
+  xy: 1187, 1433
+  size: 84, 98
+  orig: 84, 98
+  offset: 0, 0
+  index: -1
+m_rosary_small_1
+  rotate: true
+  xy: 489, 1009
+  size: 43, 61
+  orig: 43, 61
+  offset: 0, 0
+  index: -1
+m_rosary_small_2
+  rotate: true
+  xy: 298, 952
+  size: 37, 70
+  orig: 37, 70
+  offset: 0, 0
+  index: -1
+m_scarf
+  rotate: false
+  xy: 1488, 1520
+  size: 233, 225
+  orig: 233, 225
+  offset: 0, 0
+  index: -1
+m_shirt_bh
+  rotate: false
+  xy: 1188, 1711
+  size: 283, 332
+  orig: 283, 332
+  offset: 0, 0
+  index: -1
+m_shirt_l_fr
+  rotate: true
+  xy: 669, 1412
+  size: 129, 288
+  orig: 129, 288
+  offset: 0, 0
+  index: -1
+m_shirt_r_fr
+  rotate: true
+  xy: 1188, 1519
+  size: 190, 298
+  orig: 190, 298
+  offset: 0, 0
+  index: -1
+m_skirt_1
+  rotate: false
+  xy: 298, 1192
+  size: 178, 249
+  orig: 178, 249
+  offset: 0, 0
+  index: -1
+m_skirt_2
+  rotate: false
+  xy: 2, 2
+  size: 213, 366
+  orig: 213, 366
+  offset: 0, 0
+  index: -1
+m_skirt_2_bh
+  rotate: true
+  xy: 266, 546
+  size: 399, 172
+  orig: 399, 172
+  offset: 0, 0
+  index: -1
+m_sleeve_l
+  rotate: false
+  xy: 2, 947
+  size: 294, 521
+  orig: 294, 521
+  offset: 0, 0
+  index: -1
+m_sleeve_l_bh
+  rotate: false
+  xy: 641, 1543
+  size: 273, 500
+  orig: 273, 500
+  offset: 0, 0
+  index: -1
+m_sleeve_r
+  rotate: false
+  xy: 916, 1571
+  size: 270, 472
+  orig: 270, 472
+  offset: 0, 0
+  index: -1
+m_sleeve_r_bh
+  rotate: false
+  xy: 2, 1470
+  size: 298, 573
+  orig: 298, 573
+  offset: 0, 0
+  index: -1
+m_upperarm_l
+  rotate: false
+  xy: 478, 1197
+  size: 178, 244
+  orig: 178, 244
+  offset: 0, 0
+  index: -1
+m_upperarm_r
+  rotate: false
+  xy: 298, 991
+  size: 128, 199
+  orig: 128, 199
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 428, 1002
+  size: 188, 59
+  orig: 188, 59
+  offset: 0, 0
+  index: -1
+text
+  rotate: true
+  xy: 2, 370
+  size: 575, 177
+  orig: 575, 177
+  offset: 0, 0
+  index: -1
+vfx_circle_glow
+  rotate: false
+  xy: 1473, 1747
+  size: 294, 296
+  orig: 294, 296
+  offset: 0, 0
+  index: -1

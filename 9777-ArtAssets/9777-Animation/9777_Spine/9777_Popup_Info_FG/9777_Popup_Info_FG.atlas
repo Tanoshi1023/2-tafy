@@ -1,0 +1,83 @@
+
+9777_Popup_Info_FG.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10
+  rotate: false
+  xy: 734, 792
+  size: 257, 230
+  orig: 257, 230
+  offset: 0, 0
+  index: -1
+12
+  rotate: true
+  xy: 2, 2
+  size: 260, 230
+  orig: 260, 230
+  offset: 0, 0
+  index: -1
+16
+  rotate: true
+  xy: 234, 14
+  size: 248, 235
+  orig: 248, 235
+  offset: 0, 0
+  index: -1
+bg
+  rotate: false
+  xy: 429, 299
+  size: 255, 122
+  orig: 255, 122
+  offset: 0, 0
+  index: -1
+cloud_1
+  rotate: false
+  xy: 2, 521
+  size: 634, 278
+  orig: 634, 278
+  offset: 0, 0
+  index: -1
+cloud_2
+  rotate: false
+  xy: 2, 423
+  size: 658, 96
+  orig: 658, 96
+  offset: 0, 0
+  index: -1
+info
+  rotate: false
+  xy: 2, 801
+  size: 730, 221
+  orig: 730, 221
+  offset: 0, 0
+  index: -1
+mountain
+  rotate: false
+  xy: 2, 264
+  size: 425, 157
+  orig: 425, 157
+  offset: 0, 0
+  index: -1
+plus
+  rotate: false
+  xy: 471, 141
+  size: 138, 156
+  orig: 138, 156
+  offset: 0, 0
+  index: -1
+text_1
+  rotate: false
+  xy: 638, 686
+  size: 307, 104
+  orig: 307, 104
+  offset: 0, 0
+  index: -1
+text_2
+  rotate: false
+  xy: 638, 582
+  size: 308, 102
+  orig: 308, 102
+  offset: 0, 0
+  index: -1

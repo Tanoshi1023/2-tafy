@@ -1,0 +1,20 @@
+
+9777_water_behind_bg_main.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rock
+  rotate: false
+  xy: 2, 260
+  size: 427, 327
+  orig: 427, 327
+  offset: 0, 0
+  index: -1
+water
+  rotate: false
+  xy: 2, 2
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

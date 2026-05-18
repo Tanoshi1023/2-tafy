@@ -1,0 +1,90 @@
+
+9777_ui_bonus_pot.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_pot
+  rotate: false
+  xy: 2, 438
+  size: 341, 519
+  orig: 341, 519
+  offset: 0, 0
+  index: -1
+bonus_pot_glow
+  rotate: false
+  xy: 749, 1052
+  size: 341, 519
+  orig: 341, 519
+  offset: 0, 0
+  index: -1
+circle_energy_00
+  rotate: false
+  xy: 2, 959
+  size: 745, 612
+  orig: 745, 612
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 1092, 1207
+  size: 146, 146
+  orig: 146, 146
+  offset: 0, 0
+  index: -1
+glow_white
+  rotate: false
+  xy: 1310, 1429
+  size: 142, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+sparkle
+  rotate: false
+  xy: 749, 1019
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+thunder_00
+  rotate: false
+  xy: 2, 220
+  size: 216, 216
+  orig: 216, 216
+  offset: 0, 0
+  index: -1
+thunder_02
+  rotate: false
+  xy: 345, 741
+  size: 216, 216
+  orig: 216, 216
+  offset: 0, 0
+  index: -1
+thunder_04
+  rotate: false
+  xy: 1092, 1355
+  size: 216, 216
+  orig: 216, 216
+  offset: 0, 0
+  index: -1
+thunder_06
+  rotate: false
+  xy: 2, 2
+  size: 216, 216
+  orig: 216, 216
+  offset: 0, 0
+  index: -1
+thunder_08
+  rotate: false
+  xy: 345, 523
+  size: 216, 216
+  orig: 216, 216
+  offset: 0, 0
+  index: -1
+vfx_pot_bottom
+  rotate: false
+  xy: 563, 805
+  size: 151, 152
+  orig: 151, 152
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+9777_vfx_mascot.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+electric_00
+  rotate: false
+  xy: 2, 269
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_01
+  rotate: false
+  xy: 2, 42
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_02
+  rotate: false
+  xy: 126, 269
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_03
+  rotate: false
+  xy: 126, 42
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_04
+  rotate: false
+  xy: 250, 269
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_05
+  rotate: false
+  xy: 250, 42
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_06
+  rotate: false
+  xy: 374, 269
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1
+electric_07
+  rotate: false
+  xy: 374, 42
+  size: 122, 225
+  orig: 466, 263
+  offset: 170, 16
+  index: -1

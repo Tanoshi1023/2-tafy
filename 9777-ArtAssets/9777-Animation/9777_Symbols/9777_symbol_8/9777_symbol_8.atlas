@@ -1,0 +1,41 @@
+
+9777_symbol_8.png
+size: 612,612
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flute
+  rotate: true
+  xy: 337, 405
+  size: 205, 243
+  orig: 205, 243
+  offset: 0, 0
+  index: -1
+flute_add
+  rotate: true
+  xy: 337, 204
+  size: 199, 237
+  orig: 199, 237
+  offset: 0, 0
+  index: -1
+flute_bg
+  rotate: false
+  xy: 2, 2
+  size: 333, 301
+  orig: 333, 301
+  offset: 0, 0
+  index: -1
+flute_frame
+  rotate: false
+  xy: 2, 305
+  size: 333, 305
+  orig: 333, 305
+  offset: 0, 0
+  index: -1
+flute_wire
+  rotate: true
+  xy: 337, 14
+  size: 188, 168
+  orig: 188, 168
+  offset: 0, 0
+  index: -1

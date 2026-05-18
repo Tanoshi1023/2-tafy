@@ -1,0 +1,223 @@
+
+9777_Symbol_2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_White
+  rotate: false
+  xy: 204, 872
+  size: 168, 150
+  orig: 168, 150
+  offset: 0, 0
+  index: -1
+BG_White_Add
+  rotate: false
+  xy: 2, 472
+  size: 168, 150
+  orig: 168, 150
+  offset: 0, 0
+  index: -1
+Frame_White
+  rotate: false
+  xy: 2, 624
+  size: 172, 154
+  orig: 172, 154
+  offset: 0, 0
+  index: -1
+G_tongue
+  rotate: true
+  xy: 949, 942
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+W_Arm_L
+  rotate: true
+  xy: 204, 806
+  size: 64, 139
+  orig: 64, 139
+  offset: 0, 0
+  index: -1
+W_Arm_R
+  rotate: true
+  xy: 673, 895
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+W_Body
+  rotate: false
+  xy: 2, 132
+  size: 123, 138
+  orig: 123, 138
+  offset: 0, 0
+  index: -1
+W_Head
+  rotate: false
+  xy: 2, 2
+  size: 126, 128
+  orig: 126, 128
+  offset: 0, 0
+  index: -1
+W_earring_L
+  rotate: false
+  xy: 566, 892
+  size: 7, 18
+  orig: 7, 18
+  offset: 0, 0
+  index: -1
+W_earring_R
+  rotate: false
+  xy: 145, 451
+  size: 7, 19
+  orig: 7, 19
+  offset: 0, 0
+  index: -1
+W_eye_L
+  rotate: false
+  xy: 862, 931
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+W_eye_R
+  rotate: false
+  xy: 989, 962
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+W_eye_wL
+  rotate: true
+  xy: 130, 330
+  size: 16, 11
+  orig: 16, 11
+  offset: 0, 0
+  index: -1
+W_eye_wR
+  rotate: false
+  xy: 176, 637
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+W_finger_1
+  rotate: true
+  xy: 204, 785
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+W_finger_2
+  rotate: false
+  xy: 116, 319
+  size: 12, 27
+  orig: 12, 27
+  offset: 0, 0
+  index: -1
+W_hair_L
+  rotate: false
+  xy: 2, 272
+  size: 112, 198
+  orig: 112, 198
+  offset: 0, 0
+  index: -1
+W_hair_NL
+  rotate: false
+  xy: 116, 348
+  size: 27, 122
+  orig: 27, 122
+  offset: 0, 0
+  index: -1
+W_hair_NR
+  rotate: false
+  xy: 176, 650
+  size: 25, 128
+  orig: 25, 128
+  offset: 0, 0
+  index: -1
+W_hair_R
+  rotate: true
+  xy: 374, 912
+  size: 110, 205
+  orig: 110, 205
+  offset: 0, 0
+  index: -1
+W_hand_L
+  rotate: true
+  xy: 374, 875
+  size: 35, 190
+  orig: 35, 190
+  offset: 0, 0
+  index: -1
+W_hand_sleeves
+  rotate: true
+  xy: 581, 952
+  size: 70, 188
+  orig: 70, 188
+  offset: 0, 0
+  index: -1
+saliva
+  rotate: false
+  xy: 758, 899
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+snake_BeardL_2
+  rotate: false
+  xy: 810, 903
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+snake_BeardR
+  rotate: false
+  xy: 949, 974
+  size: 73, 48
+  orig: 73, 48
+  offset: 0, 0
+  index: -1
+snake_Beard_1
+  rotate: false
+  xy: 345, 839
+  size: 12, 31
+  orig: 12, 31
+  offset: 0, 0
+  index: -1
+snake_White
+  rotate: false
+  xy: 2, 780
+  size: 200, 242
+  orig: 200, 242
+  offset: 0, 0
+  index: -1
+snake_head
+  rotate: false
+  xy: 862, 943
+  size: 85, 79
+  orig: 85, 79
+  offset: 0, 0
+  index: -1
+snake_jaw
+  rotate: false
+  xy: 581, 908
+  size: 90, 42
+  orig: 90, 42
+  offset: 0, 0
+  index: -1
+snake_jaw1
+  rotate: false
+  xy: 771, 947
+  size: 89, 75
+  orig: 89, 75
+  offset: 0, 0
+  index: -1
+snake_tongue
+  rotate: false
+  xy: 843, 911
+  size: 17, 34
+  orig: 17, 34
+  offset: 0, 0
+  index: -1

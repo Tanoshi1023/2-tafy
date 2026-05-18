@@ -1,0 +1,83 @@
+
+9777_Spin_Counter.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Glow_Frame
+  rotate: false
+  xy: 2, 739
+  size: 203, 263
+  orig: 203, 263
+  offset: 0, 0
+  index: -1
+Glow_Frame2
+  rotate: false
+  xy: 2, 474
+  size: 203, 263
+  orig: 203, 263
+  offset: 0, 0
+  index: -1
+Spin
+  rotate: true
+  xy: 521, 919
+  size: 83, 156
+  orig: 83, 156
+  offset: 0, 0
+  index: -1
+Spin_Frame
+  rotate: false
+  xy: 364, 679
+  size: 93, 166
+  orig: 93, 166
+  offset: 0, 0
+  index: -1
+Spin_Glow
+  rotate: false
+  xy: 2, 2
+  size: 83, 156
+  orig: 83, 156
+  offset: 0, 0
+  index: -1
+VFX_Spin_Trigger_1
+  rotate: false
+  xy: 207, 847
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+VFX_Spin_Trigger_2
+  rotate: false
+  xy: 2, 317
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+VFX_Spin_Trigger_3
+  rotate: false
+  xy: 207, 690
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+VFX_Spin_Trigger_4
+  rotate: false
+  xy: 364, 847
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+VFX_Spin_Trigger_5
+  rotate: false
+  xy: 2, 160
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+VFX_Spin_Trigger_6
+  rotate: false
+  xy: 207, 533
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
